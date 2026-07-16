@@ -9,6 +9,8 @@ Run the current suite from the repository root:
 
 ```sh
 dotnet test tests/RpgGame.Core.Tests/RpgGame.Core.Tests.csproj
+
+play morrowind
 ```
 
 The Milestone 1 integration test uses a unique directory beneath the operating system's
